@@ -18,7 +18,7 @@ A scrolling story page for Ziona Cutliff's sponsorship outreach. Ziona, 16, from
 | `base.css` | Browser reset. Rarely needs editing. |
 | `app.js` | Swaps the photo as you scroll, fills the progress line, draws the expenses bar. |
 | `assets/img/` | The photos, resized for the web. |
-| `SOURCES.txt` | Where the words, facts and photos came from. |
+| `SOURCES.txt` | Where the words, facts and photos came from. Kept in the repository only; it does not appear on the page. |
 
 ## How to edit in the browser
 

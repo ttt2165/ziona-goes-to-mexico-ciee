@@ -266,12 +266,6 @@ a:hover { color: var(--color-primary); }
 .closing p { font-family: var(--font-display); font-weight: 400; font-size: var(--text-xl); line-height: 1.25; max-width: 30ch; }
 .closing footer { margin-top: var(--space-4); color: var(--color-text-muted); font-size: var(--text-sm); }
 
-/* ---------- sources ---------- */
-.sources { padding-block: var(--space-12) var(--space-16); border-top: 1px solid var(--color-line); font-size: var(--text-sm); color: var(--color-text-muted); }
-.sources h2 { font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: var(--space-4); max-width: 72rem; margin-inline: auto; padding-inline: var(--gutter); }
-.sources ul { list-style: none; display: grid; gap: var(--space-2); max-width: 72rem; margin-inline: auto; padding-inline: var(--gutter); }
-.sources li { max-width: none; overflow-wrap: anywhere; }
-
 /* ---------- small screens: top bar ---------- */
 @media (max-width: 640px) {
   .brand { display: none; }
