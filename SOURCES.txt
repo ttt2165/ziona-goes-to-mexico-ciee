@@ -1,0 +1,33 @@
+SOURCES AND CREDITS
+Ziona Goes to Mexico CIEE
+
+WORDS
+All quoted text is Ziona Cutliff's own writing, taken from two documents:
+- "CIEE: pitch and precision" (her sponsorship pitch and expense estimates)
+- "Ziona - 2027 CIEE - Culinary Arts - Mexico" (her CIEE application essay)
+Quotes are excerpts. One spelling was corrected: "Merída" to "Mérida".
+
+NUMBERS
+The deposit ($1,000), remaining balance ($2,090), airfare ($600 to $800) and the
+total (around $4,090) are Ziona's estimates from her pitch. The "daily and weekly
+needs" amount (about $200 to $400) is what is left of the $4,090 after the other
+three lines: 4,090 - 1,000 - 2,090 - 800 = 200, and 4,090 - 1,000 - 2,090 - 600 = 400.
+
+PROGRAM FACTS
+- About CIEE: https://www.ciee.org/about
+- Culinary Arts & Mexican Culture, Mérida (description, 2027 session dates,
+  listed cost, sample itinerary, what tuition includes):
+  https://www.ciee.org/go-abroad/high-school-study-abroad/summer/programs/mexico/merida/culinary-arts-mexican-culture
+Checked December 29, 2026. CIEE notes its sample itinerary is based on the prior
+year and subject to change.
+
+PHOTOS
+From the "Ziona CIEE Photos" folder. Photos were resized and re-saved for the web;
+location data stored in the original files was not carried over.
+
+FONTS
+Zodiak and Switzer, from Fontshare (https://www.fontshare.com).
+
+HOW THE PAGE WAS MADE
+The layout, code and section labels were generated with an AI assistant
+(Perplexity Computer) from the two documents and the photo folder above.
